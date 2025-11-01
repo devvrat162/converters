@@ -1,0 +1,16 @@
+<div class="container">
+  <h2>PDF to JPG Converter</h2>
+  <div class="upload-section">
+    <input type="file" (change)="onFileSelected($event)" accept=".pdf" #fileUpload>
+    <button (click)="fileUpload.click()" class="upload-btn">Choose PDF</button>
+    <span *ngIf="fileName()">{{ fileName() }}</span>
+  </div>
+  <button (click)="convert()" [disabled]="!file()" class="convert-btn">Convert</button>
+
+  <div *ngIf="convertedImages().length > 0" class="image-grid">
+    <div *ngFor="let image of convertedImages(); let i = index" class="image-container">
+      <img [src]="image" alt="Converted page {{ i + 1 }}">
+      <a [href]="image" [download]="'page_' + (i + 1) + '.jpg'" class="download-link">Download Page {{ i + 1 }}</a>
+    </div>
+  </div>
+</div>

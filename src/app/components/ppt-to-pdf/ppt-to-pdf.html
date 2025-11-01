@@ -1,0 +1,8 @@
+<div class="card">
+  <h2>PowerPoint to PDF</h2>
+  <input type="file" accept=".ppt,.pptx" (change)="onFileChange($event)">
+  <button>Convert to PDF</button>
+  @if (message()) {
+    <p>{{ message() }}</p>
+  }
+</div>

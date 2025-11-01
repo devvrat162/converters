@@ -1,0 +1,8 @@
+<div class="card">
+  <h2>Image to PDF</h2>
+  <input type="file" multiple accept="image/png, image/jpeg" (change)="onFileChange($event)">
+  <button>Convert to PDF</button>
+  @if (message()) {
+    <p>{{ message() }}</p>
+  }
+</div>

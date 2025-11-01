@@ -1,0 +1,38 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+}
+
+.upload-section {
+  margin-bottom: 1rem;
+}
+
+.upload-btn, .convert-btn, .download-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 0.5rem;
+}
+
+.upload-btn:hover, .convert-btn:hover, .download-btn:hover {
+  background-color: #0056b3;
+}
+
+.convert-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.success-message {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+input[type="file"] {
+  display: none;
+}

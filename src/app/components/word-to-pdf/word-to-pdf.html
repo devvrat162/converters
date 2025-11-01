@@ -1,0 +1,9 @@
+<div class="card">
+  <h2>Word to PDF</h2>
+  <input type="file" accept=".doc,.docx" (change)="onFileChange($event)">
+  <div #docxPreview></div>
+  <button (click)="convertToPdf()">Convert to PDF</button>
+  @if (message()) {
+    <p>{{ message() }}</p>
+  }
+</div>

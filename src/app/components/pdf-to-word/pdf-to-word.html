@@ -1,0 +1,14 @@
+<div class="container">
+  <h2>PDF to Word Converter</h2>
+  <div class="upload-section">
+    <input type="file" (change)="onFileSelected($event)" accept=".pdf" #fileUpload>
+    <button (click)="fileUpload.click()" class="upload-btn">Choose PDF</button>
+    <span *ngIf="fileName()">{{ fileName() }}</span>
+  </div>
+  <button (click)="convert()" [disabled]="!file()" class="convert-btn">Convert</button>
+
+  <div *ngIf="converted()" class="success-message">
+    <p>Conversion successful!</p>
+    <button (click)="download()" class="download-btn">Download Word File</button>
+  </div>
+</div>
